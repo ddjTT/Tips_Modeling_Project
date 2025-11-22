@@ -1,0 +1,5 @@
+Model,Accuracy,F1_Macro
+Logistic Regression,0.4098,0.3348
+Random Forest,0.6393,0.3278
+XGBoost,0.6557,0.3236
+LightGBM,0.5574,0.4205
